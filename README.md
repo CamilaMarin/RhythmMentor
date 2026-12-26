@@ -4,9 +4,9 @@ RhythmMentor ayuda a personas que practican batería de forma autodidacta a orga
 
 ## Demo
 
-Haz clic en la imagen para reproducir el clip de 33 segundos con audio, a velocidad normal. [Ver la grabación completa](grabacion.mov).
+Haz clic en la imagen para reproducir el clip de 33 segundos con audio, a velocidad normal. [Ver la grabación completa](grabacion.mp4).
 
-[![Ver demo de RhythmMentor](docs/gates/gate3/evidencias/miniatura-demo.png)](docs/gates/gate3/evidencias/demo-rhythmmentor.mov)
+[![Ver demo de RhythmMentor](docs/gates/gate3/evidencias/miniatura-demo.png)](docs/gates/gate3/evidencias/demo-rhythmmentor.mp4)
 
 En el frontend puedes:
 
